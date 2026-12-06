@@ -5,6 +5,10 @@ enrolled character owner's own video data. Phase one: pipeline and app,
 proven end to end at small scale, multi-character architecture in place,
 one character enrolled (Frozen In Flames, tenant one).
 
+## Live demo
+
+[Generation History](https://frozen-in-flames.github.io/frozen-in-flames-video-model/): every video the model has generated, playable, with the image of every frame it produced shown under it. The demo shows the generations themselves rather than describing them.
+
 ## Claims
 
 ### Claim 1: Offline generation from a model trained on the owner's data only
