@@ -1,0 +1,469 @@
+{
+  "manifest": "/home/hatch/workspace/research/video-corpus-inventory-2026-12-06.md",
+  "duplicate_map_entries": 26,
+  "clips": [
+    {
+      "clip_id": "clip_000",
+      "source_path": "/home/hatch/workspace/user/files/5E560715-07DC-4345-989A-C615A96A8C1D-ScreenRecording_11-05-2026 13-59-19_1.mp4",
+      "source_name": "5E560715-07DC-4345-989A-C615A96A8C1D-ScreenRecording_11-05-2026 13-59-19_1.mp4",
+      "kept": true,
+      "md5": "1e7870ce01ba7622a1d057ea884d8437",
+      "sample_hashes": [
+        "00000000ffff0000",
+        "00000000ffff0400",
+        "00000000ffff9000"
+      ],
+      "tags": [
+        "clip",
+        "screen",
+        "recording"
+      ],
+      "duration_s": 314.82,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_000.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_000",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_001",
+      "source_path": "/home/hatch/workspace/user/files/FBD9E147-15AC-4C3B-A2FF-CB51F1F35F7F-ScreenRecording_10-25-2026 04-21-41_1.mp4",
+      "source_name": "FBD9E147-15AC-4C3B-A2FF-CB51F1F35F7F-ScreenRecording_10-25-2026 04-21-41_1.mp4",
+      "kept": true,
+      "md5": "877a1b2c266fed274621be2d7676eff4",
+      "sample_hashes": [
+        "01fffe8000000000",
+        "00fffefc00000000",
+        "fcfd702018000000"
+      ],
+      "tags": [
+        "clip",
+        "screen",
+        "recording"
+      ],
+      "duration_s": 110.79,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_001.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_001",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_002",
+      "source_path": "/home/hatch/workspace/user/files/F3A8D817-0CE1-4EB1-A4E4-F26C2FB1341B-exported+A29DC146-B04E-4540-9FB8-A604950A0621.mp4",
+      "source_name": "F3A8D817-0CE1-4EB1-A4E4-F26C2FB1341B-exported+A29DC146-B04E-4540-9FB8-A604950A0621.mp4",
+      "kept": true,
+      "md5": "5a9dcf380475e35565d9f689de03dfa9",
+      "sample_hashes": [
+        "3c00407c70f8f000",
+        "201f1f1f1f1f1f1f",
+        "007f7f7f00007ffc"
+      ],
+      "tags": [
+        "clip",
+        "exported"
+      ],
+      "duration_s": 146.08,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_002.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_002",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_003",
+      "source_path": "/home/hatch/workspace/user/files/753008EC-7D98-45C4-ABA6-979DB75546D6-ScreenRecording_10-25-2026 04-49-53_1.mp4",
+      "source_name": "753008EC-7D98-45C4-ABA6-979DB75546D6-ScreenRecording_10-25-2026 04-49-53_1.mp4",
+      "kept": true,
+      "md5": "3958874e11a79402b28ac8de8cdc6c9f",
+      "sample_hashes": [
+        "0006ff7e60400000",
+        "0006ff3e7c7e4600",
+        "6002fe7e7e40003c"
+      ],
+      "tags": [
+        "clip",
+        "screen",
+        "recording"
+      ],
+      "duration_s": 79.4,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_003.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_003",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_004",
+      "source_path": "/home/hatch/workspace/user/files/1BE81FED-3D7D-491A-93FF-F31633BFCB88-exported+E7BAAF60-B1B4-4E8A-BD37-1DD02654A9A7.mp4",
+      "source_name": "1BE81FED-3D7D-491A-93FF-F31633BFCB88-exported+E7BAAF60-B1B4-4E8A-BD37-1DD02654A9A7.mp4",
+      "kept": true,
+      "md5": "c6637b998324447c7ab64bc4e8702fcb",
+      "sample_hashes": [
+        "00087cdefc7fcf07",
+        "00183c18e7ffffbd",
+        "003c7c7e3c3c3800"
+      ],
+      "tags": [
+        "clip",
+        "exported"
+      ],
+      "duration_s": 70.0,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_004.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_004",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_005",
+      "source_path": "/home/hatch/workspace/user/files/25469D75-467C-4E10-9CCA-0D6C0C859F81-ScreenRecording_11-15-2026 13-40-13_1.mp4",
+      "source_name": "25469D75-467C-4E10-9CCA-0D6C0C859F81-ScreenRecording_11-15-2026 13-40-13_1.mp4",
+      "kept": true,
+      "md5": "a912a023e94bc2cf510dbad77ea94331",
+      "sample_hashes": [
+        "00808080efffff00",
+        "000000c0c1ffff0f",
+        "00ff000080ffff0f"
+      ],
+      "tags": [
+        "clip",
+        "screen",
+        "recording"
+      ],
+      "duration_s": 73.84,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_005.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_005",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_006",
+      "source_path": "/home/hatch/workspace/user/files/57D4D5CD-F7F3-4256-BB8B-54A9F9BCDF7E-RPReplay_Final1791483919.mp4",
+      "source_name": "57D4D5CD-F7F3-4256-BB8B-54A9F9BCDF7E-RPReplay_Final1791483919.mp4",
+      "kept": true,
+      "md5": "6493cfc000cf73ff413b9b895dd50609",
+      "sample_hashes": [
+        "005c507064727f00",
+        "00787e7a585e405e",
+        "00181e085c7e7e5e"
+      ],
+      "tags": [
+        "clip",
+        "replay",
+        "capture"
+      ],
+      "duration_s": 94.5,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_006.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_006",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_007",
+      "source_path": "/home/hatch/workspace/user/files/45F3E649-B990-428D-864F-744B6323766B-exported+077CA287-AE00-48D8-948D-F46C97FB392F.mp4",
+      "source_name": "45F3E649-B990-428D-864F-744B6323766B-exported+077CA287-AE00-48D8-948D-F46C97FB392F.mp4",
+      "kept": true,
+      "md5": "f4012bf086a8b924ddbeb50713e94153",
+      "sample_hashes": [
+        "f830707073c3e1e0",
+        "00fff7c340667c20",
+        "5628fe85e6fe3c74"
+      ],
+      "tags": [
+        "clip",
+        "exported"
+      ],
+      "duration_s": 39.97,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_007.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_007",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_008",
+      "source_path": "/home/hatch/workspace/user/files/38649966-B3D3-4045-92C8-871C8184BFCF-ScreenRecording_10-25-2026 03-09-30_1.mp4",
+      "source_name": "38649966-B3D3-4045-92C8-871C8184BFCF-ScreenRecording_10-25-2026 03-09-30_1.mp4",
+      "kept": true,
+      "md5": "43ff76e0732311590ff385c02edefc55",
+      "sample_hashes": [
+        "427e7e7e7e701e00",
+        "c3e1c1b0fd7e0600",
+        "121f00060e3e3f1f"
+      ],
+      "tags": [
+        "clip",
+        "screen",
+        "recording"
+      ],
+      "duration_s": 33.31,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_008.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_008",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_009",
+      "source_path": "/home/hatch/workspace/user/files/47A586D7-7F7D-4A0D-AC1C-EB3D7815E338-ScreenRecording_11-16-2026 14-09-20_1.mp4",
+      "source_name": "47A586D7-7F7D-4A0D-AC1C-EB3D7815E338-ScreenRecording_11-16-2026 14-09-20_1.mp4",
+      "kept": true,
+      "md5": "b1a544d1ac1b684c91c41ffaba246d9d",
+      "sample_hashes": [
+        "00fff7f7e7e78000",
+        "00001818187e7e00",
+        "00fffff7f7e38000"
+      ],
+      "tags": [
+        "clip",
+        "screen",
+        "recording"
+      ],
+      "duration_s": 22.59,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_009.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_009",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_010",
+      "source_path": "/home/hatch/workspace/user/files/1A955488-8174-43DA-BEC6-18008DE46205-exported+F3425876-FDF8-4260-9908-374167FB639B.mp4",
+      "source_name": "1A955488-8174-43DA-BEC6-18008DE46205-exported+F3425876-FDF8-4260-9908-374167FB639B.mp4",
+      "kept": true,
+      "md5": "72c962042cb3b0940379c75f15c197e4",
+      "sample_hashes": [
+        "003c3c3c1cf3ffff",
+        "00183c3c7effff00",
+        "003c7c7c3c1e3e00"
+      ],
+      "tags": [
+        "clip",
+        "exported"
+      ],
+      "duration_s": 20.02,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_010.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_010",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_011",
+      "source_path": "/home/hatch/workspace/user/files/7685A503-41B4-48A6-8744-52E6D80CB61C-ScreenRecording_10-25-2026 03-16-51_1.mp4",
+      "source_name": "7685A503-41B4-48A6-8744-52E6D80CB61C-ScreenRecording_10-25-2026 03-16-51_1.mp4",
+      "kept": true,
+      "md5": "642232f9e6e56f0c02194ee30b4ce643",
+      "sample_hashes": [
+        "0018007e7f7f3e3e",
+        "023e3e3f003e3e3e",
+        "1e3e1c1e3f3e1800"
+      ],
+      "tags": [
+        "clip",
+        "screen",
+        "recording"
+      ],
+      "duration_s": 19.37,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_011.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_011",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_012",
+      "source_path": "/home/hatch/workspace/user/files/E08FC3A4-A36F-4E8E-9698-C2F20D797A86-ScreenRecording_10-25-2026 03-14-17_1.mp4",
+      "source_name": "E08FC3A4-A36F-4E8E-9698-C2F20D797A86-ScreenRecording_10-25-2026 03-14-17_1.mp4",
+      "kept": true,
+      "md5": "3cd834ecc889d488483c6b6b3d180ff6",
+      "sample_hashes": [
+        "00003e1f1e1e3f3e",
+        "003f3f1e1e1e003e",
+        "003e3e3e3e3e0000"
+      ],
+      "tags": [
+        "clip",
+        "screen",
+        "recording"
+      ],
+      "duration_s": 16.8,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_012.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_012",
+      "frame_count": 120
+    },
+    {
+      "clip_id": "clip_013",
+      "source_path": "/home/hatch/workspace/user/files/40D71E27-7244-42B3-A868-DC3A7DF4DEA1-ScreenRecording_10-25-2026 04-02-46_1.mp4",
+      "source_name": "40D71E27-7244-42B3-A868-DC3A7DF4DEA1-ScreenRecording_10-25-2026 04-02-46_1.mp4",
+      "kept": true,
+      "md5": "8eac22ae8df228fdd7dd52bff1553032",
+      "sample_hashes": [
+        "c3fffffffc3f3f00",
+        "000018fcfefbfbe3",
+        "c3ffffe680ff7f00"
+      ],
+      "tags": [
+        "clip",
+        "screen",
+        "recording"
+      ],
+      "duration_s": 12.84,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_013.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_013",
+      "frame_count": 103
+    },
+    {
+      "clip_id": "clip_014",
+      "source_path": "/home/hatch/workspace/user/files/4EBDCD2E-631B-48BA-AD03-3DF94042F693-exported+EE92FBDA-72D4-497D-AF8A-1ED3EDB90EAA.mp4",
+      "source_name": "4EBDCD2E-631B-48BA-AD03-3DF94042F693-exported+EE92FBDA-72D4-497D-AF8A-1ED3EDB90EAA.mp4",
+      "kept": true,
+      "md5": "3c9e1d4ea7216fa1b293e96f456eada0",
+      "sample_hashes": [
+        "bf0000000efffffe",
+        "ff81800044c0ffff",
+        "ff01900006c3ffff"
+      ],
+      "tags": [
+        "clip",
+        "exported"
+      ],
+      "duration_s": 10.03,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_014.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_014",
+      "frame_count": 80
+    },
+    {
+      "clip_id": "clip_015",
+      "source_path": "/home/hatch/workspace/user/files/CDF72EDD-8916-4488-AB22-5FB962B5A232-exported+058A7AC5-7AD1-4732-AD8A-C07AC1113B1A.mp4",
+      "source_name": "CDF72EDD-8916-4488-AB22-5FB962B5A232-exported+058A7AC5-7AD1-4732-AD8A-C07AC1113B1A.mp4",
+      "kept": true,
+      "md5": "37da05d0c06b8ec74dab728429fbbc79",
+      "sample_hashes": [
+        "000072fff7810080",
+        "00707af2f3f10000",
+        "f0f8f8f0f0f0e020"
+      ],
+      "tags": [
+        "clip",
+        "exported"
+      ],
+      "duration_s": 10.03,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_015.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_015",
+      "frame_count": 80
+    },
+    {
+      "clip_id": "clip_016",
+      "source_path": "/home/hatch/workspace/user/files/41759934-3132-4F53-A031-BFCCEEE4738A-exported+B6D0E353-7EF9-499A-BD08-052CCED807EB.mp4",
+      "source_name": "41759934-3132-4F53-A031-BFCCEEE4738A-exported+B6D0E353-7EF9-499A-BD08-052CCED807EB.mp4",
+      "kept": true,
+      "md5": "45ebaca75aff6e1dc164a8a1ca53571c",
+      "sample_hashes": [
+        "003c3c7e3808f3ff",
+        "083e3e7e3c0c71ff",
+        "003e3e7e3c1c71ff"
+      ],
+      "tags": [
+        "clip",
+        "exported"
+      ],
+      "duration_s": 10.02,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_016.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_016",
+      "frame_count": 80
+    },
+    {
+      "clip_id": "clip_017",
+      "source_path": "/home/hatch/workspace/user/files/583D2DC3-BF72-42B2-8C32-19A8E17298D9-exported+6D1C75DE-98F7-48BE-B775-7F49595527D9.mp4",
+      "source_name": "583D2DC3-BF72-42B2-8C32-19A8E17298D9-exported+6D1C75DE-98F7-48BE-B775-7F49595527D9.mp4",
+      "kept": true,
+      "md5": "977aa32af117b262e5d19473f96a851e",
+      "sample_hashes": [
+        "c1ffefc740667620",
+        "00ffe7c3c3e72600",
+        "00ffe7e3c0662624"
+      ],
+      "tags": [
+        "clip",
+        "exported"
+      ],
+      "duration_s": 10.03,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_017.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_017",
+      "frame_count": 80
+    },
+    {
+      "clip_id": "clip_018",
+      "source_path": "/home/hatch/workspace/user/files/4BF8F88C-F5AB-4522-9ED0-28F5B9B1F20D-exported+B8C173AB-F9FB-4B41-A6C5-8C0D84F48A99.mp4",
+      "source_name": "4BF8F88C-F5AB-4522-9ED0-28F5B9B1F20D-exported+B8C173AB-F9FB-4B41-A6C5-8C0D84F48A99.mp4",
+      "kept": true,
+      "md5": "fb48d511d8c4104f463bd5a6d565af1b",
+      "sample_hashes": [
+        "00287c7c3d030000",
+        "00287cff7f000000",
+        "003c7e7e3c000000"
+      ],
+      "tags": [
+        "clip",
+        "exported"
+      ],
+      "duration_s": 10.03,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_018.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_018",
+      "frame_count": 80
+    },
+    {
+      "clip_id": "clip_019",
+      "source_path": "/home/hatch/workspace/user/files/F001602A-CAAF-4EF4-B06C-63BA435E8C0A-exported+C0EC971E-475F-4FE9-B299-D7094FE5E9CE.mp4",
+      "source_name": "F001602A-CAAF-4EF4-B06C-63BA435E8C0A-exported+C0EC971E-475F-4FE9-B299-D7094FE5E9CE.mp4",
+      "kept": true,
+      "md5": "ff329345e13feffdab3b51ee18bd1ff6",
+      "sample_hashes": [
+        "001c3c3c3cffff3e",
+        "083e3e3e1c4cffff",
+        "003c3c3c18ffffff"
+      ],
+      "tags": [
+        "clip",
+        "exported"
+      ],
+      "duration_s": 10.02,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_019.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_019",
+      "frame_count": 80
+    },
+    {
+      "clip_id": "clip_020",
+      "source_path": "/home/hatch/workspace/user/files/75C86B9C-90D5-471D-9026-8BC4B717CB25-RPReplay_Final1792859969.mp4",
+      "source_name": "75C86B9C-90D5-471D-9026-8BC4B717CB25-RPReplay_Final1792859969.mp4",
+      "kept": true,
+      "md5": "1abf49224fde43d51797aeee5cdf23a3",
+      "sample_hashes": [
+        "e73fff0001c3ffff",
+        "007e7e7e7e5e0000",
+        "007e7e7f7e5a0000"
+      ],
+      "tags": [
+        "clip",
+        "replay",
+        "capture"
+      ],
+      "duration_s": 1.95,
+      "normalized_clip": "characters/frozen-in-flames/data/clips/clip_020.mp4",
+      "frames_dir": "characters/frozen-in-flames/data/frames/clip_020",
+      "frame_count": 16
+    },
+    {
+      "clip_id": null,
+      "source_path": "/home/hatch/workspace/user/files/5DA374CF-555A-4217-8F74-B12BFFB36CB1-exported+F3425876-FDF8-4260-9908-374167FB639B.mp4",
+      "source_name": "5DA374CF-555A-4217-8F74-B12BFFB36CB1-exported+F3425876-FDF8-4260-9908-374167FB639B.mp4",
+      "kept": false,
+      "duplicate_of": "1A955488-8174-43DA-BEC6-18008DE46205-exported+F3425876-FDF8-4260-9908-374167FB639B.mp4",
+      "reason": "perceptual duplicate (sample frame hashes match)",
+      "md5": "e09a077fc2dec06d17d678f2ff0c7385",
+      "tags": [
+        "clip",
+        "exported"
+      ]
+    },
+    {
+      "clip_id": null,
+      "source_path": "/home/hatch/workspace/user/files/AE399324-ECE8-4320-9012-F0200506CB3B-exported+F3425876-FDF8-4260-9908-374167FB639B.mp4",
+      "source_name": "AE399324-ECE8-4320-9012-F0200506CB3B-exported+F3425876-FDF8-4260-9908-374167FB639B.mp4",
+      "kept": false,
+      "duplicate_of": "1A955488-8174-43DA-BEC6-18008DE46205-exported+F3425876-FDF8-4260-9908-374167FB639B.mp4",
+      "reason": "perceptual duplicate (sample frame hashes match)",
+      "md5": "ea51cb3755c8d7999067d98cbcb06e94",
+      "tags": [
+        "clip",
+        "exported"
+      ]
+    }
+  ],
+  "totals": {
+    "sources_seen": 23,
+    "clips_kept": 21,
+    "duplicates_dropped": 2,
+    "frames_extracted": 2159
+  }
+}
