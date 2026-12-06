@@ -1,0 +1,5 @@
+# Runtime dependencies for the offline video model app.
+# Everything runs on CPU. ffmpeg and ffprobe are system tools, not pip packages.
+torch==2.4.1        # CPU build is sufficient
+numpy>=1.26
+Pillow>=10.0

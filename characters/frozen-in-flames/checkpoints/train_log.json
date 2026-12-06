@@ -1,0 +1,38 @@
+{
+  "frames_train": 1920,
+  "frames_val": 240,
+  "train_clips": [
+    "clip_000",
+    "clip_002",
+    "clip_004",
+    "clip_005",
+    "clip_006",
+    "clip_007",
+    "clip_008",
+    "clip_009",
+    "clip_010",
+    "clip_011",
+    "clip_012",
+    "clip_013",
+    "clip_014",
+    "clip_015",
+    "clip_016",
+    "clip_017",
+    "clip_018",
+    "clip_019",
+    "clip_020"
+  ],
+  "val_clips": [
+    "clip_001",
+    "clip_003"
+  ],
+  "epochs": 12,
+  "batch_size": 32,
+  "lr": 0.001,
+  "train_loss_first_epoch": 0.06796019642303387,
+  "train_loss_last_epoch": 0.011306524059424799,
+  "val_recon_mse_untrained": 0.1491926670074463,
+  "val_recon_mse_trained": 0.010746950738959843,
+  "train_seconds": 184.7,
+  "parameters": 1644355
+}

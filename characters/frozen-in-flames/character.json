@@ -1,0 +1,11 @@
+{
+  "character_id": "frozen-in-flames",
+  "display_name": "Frozen In Flames",
+  "status": "active",
+  "key_fingerprint": "a1d59eb1da414ead8dda9df009c0cc9d127b5e2ab4aa9e2bc0cb425c56a31a01",
+  "consent": {
+    "train_on_own_data": true,
+    "allow_shared_training": false
+  },
+  "enrolled_at": 1796590911
+}
