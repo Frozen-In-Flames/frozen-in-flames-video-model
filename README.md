@@ -3,7 +3,9 @@
 A video generation app that runs fully offline, trained only on the
 enrolled character owner's own video data. Phase one: pipeline and app,
 proven end to end at small scale, multi-character architecture in place,
-one character enrolled (Frozen In Flames, tenant one).
+one character enrolled (Frozen In Flames, tenant one). Phase two: the
+same pipeline trained on the full Sora corpus on Azure; its generations
+are published in the live demo alongside phase one.
 
 ## Live demo
 
@@ -144,17 +146,46 @@ count, and frame rate.
   frames). Probe values are listed under Claim 1.
 - Tests: python3 -m unittest discover -s tests (17 tests, OK).
 
-## UNPROVEN in phase one, stated plainly
+## Phase two: full Sora corpus (December 6 to 7, 2026)
 
-- Full-corpus training on the Sora export and Google Takeout data:
-  UNPROVEN. Those exports are in transit; no phase one number describes
-  them. The prep path that will receive them is the one proven here.
-- Generation quality at production scale: UNPROVEN. Phase one frames are
-  64 by 64 upscaled to 256 by 256, motion is latent traversal rather
-  than learned temporal dynamics, and output is short clips only.
+Trained on Azure (fif-host) with the same pipeline functions and the
+same settings as phase one, in phase-two directories, so the phase one
+artifacts were untouched.
+
+- Corpus: both Sora exports, downloaded byte-exact from the owner's
+  Google Drive (990,118,680 and 443,934,134 bytes). 146 MP4 files,
+  1,953.7 seconds total, all 30 fps. Zero exact duplicates; 8 perceptual
+  duplicates dropped, 138 clips kept; zero overlap with the phase one
+  corpus.
+- Prep: 14,313 frames extracted; 14,117 training frames (136 clips),
+  196 held out from two clips the model never trained on.
+- Training: 12 epochs, loss 0.03824 to 0.01111. Held-out reconstruction
+  MSE: 0.10432 for an untrained model with the same seed, 0.01473 after
+  training, about 7.1 times lower. Phase one measured about 14 times on
+  its narrower corpus; the Sora footage is more varied, and both
+  numbers stand as measured, one per corpus.
+- Samples: sample-interp.mp4 (latent interpolation between the middle
+  frames of clip_082 and clip_124, the most different pair the pipeline
+  selects) and sample-walk.mp4 (a smoothed latent walk from the
+  clip_082 seed frame), each 48 frames, 256 by 256, 8 fps, 6.0 s,
+  ffprobe-verified on the host and again after copy-back. Published in
+  the live Generation History as Generations 3 and 4, with the image of
+  every frame shown the same way as phase one.
+- Checkpoint: characters/frozen-in-flames/checkpoints-sora/
+  frame_vae.pt on the training host (6,587,720 bytes, 1,644,355
+  parameters); the run's train_log.json is kept in that directory in
+  this repository.
+
+## UNPROVEN, stated plainly
+
+- Google Takeout corpus integration: UNPROVEN. That export is in
+  transit; per the owner's order it becomes a later fine-tune when it
+  lands. No number above describes it.
+- Generation quality at production scale: UNPROVEN. Frames are 64 by 64
+  upscaled to 256 by 256, motion is latent traversal rather than
+  learned temporal dynamics, and output is short clips only.
 - True text conditioned generation: UNPROVEN. The prompt mode is keyword
-  seeded retrieval. A diffusion backbone is the phase two candidate.
-- Azure-scale training: UNPROVEN. Nothing in phase one ran on Azure.
+  seeded retrieval, in phase two as in phase one.
 - Passkey enrollment layer: UNPROVEN (see Claim 3).
 
 ## Running it
